@@ -1,0 +1,1 @@
+Welcome to the RoRxDestiny wiki! Logged here will be devblogs documenting small stages of this game's development.
